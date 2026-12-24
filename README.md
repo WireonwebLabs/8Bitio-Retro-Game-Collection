@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="8Bitio app icon" />
+  <img src="assets/icon.webp" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="8Bitio app icon" />
 </p>
 
 <h1 align="center">8Bitio: Retro Game Collection</h1>
@@ -14,15 +14,14 @@
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="8Bitio banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="8Bitio screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="8Bitio screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="8Bitio screenshot 3" />
+  <img src="assets/screenshot-1.webp" width="230" alt="8Bitio screenshot 1" />
+  <img src="assets/screenshot-2.webp" width="230" alt="8Bitio screenshot 2" />
+  <img src="assets/screenshot-3.webp" width="230" alt="8Bitio screenshot 3" />
 </p>
 
 ## Features
 
 - **Classic Portable Gaming Anywhere:** 8Bitio packages classic-style 8-bit games into a lightweight application container that maintains low cellular data usage and minimizes local battery drain.
-- **Key Features & Highlights:** Curated Retro Library: Access a diverse assortment of original 8-bit styled platformers, puzzle challenges, and retro arcade titles within a single, organized hub.
 - **Authentic Visual Experience:** Enjoy classic high-contrast pixel-art aesthetics rendered with crisp visual display scaling and clean visual clarity.
 - **Precision Touch Controls:** Responsive on-screen virtual directional controls engineered for smooth input feedback and intuitive gameplay.
 - **Low Storage Footprint:** Highly compressed app architecture ensures fast installations and leaves ample space on your mobile device.
